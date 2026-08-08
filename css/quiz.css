@@ -316,11 +316,14 @@
 
 .answer-row input {
   flex: 1;
+  min-width: 0;
   background: none;
   border: none;
   outline: none;
   color: var(--text-primary);
-  font-size: 14px;
+  /* iOS Safari zooms the page in whenever a focused field is under 16px,
+     so this stays at 16 rather than the 14 the rest of the UI uses. */
+  font-size: 16px;
   font-weight: 400;
 }
 
