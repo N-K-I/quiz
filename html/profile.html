@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lyric Quiz — Your stats</title>
+<link rel="stylesheet" href="../css/fonts.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/profile.css">
+</head>
+<body class="page-profile">
+
+<div class="screen profile-screen">
+  <header class="screen-header">
+    <a href="../index.html" class="back-chevron" aria-label="Back">‹</a>
+    <p class="mono-label profile-title">Your stats</p>
+    <span class="icon-button profile-avatar" aria-hidden="true"></span>
+  </header>
+
+  <div class="segmented profile-toggle" id="profile-toggle"></div>
+
+  <div class="ring-card glass">
+    <div class="ring-wrap">
+      <svg class="ring-svg" viewBox="0 0 100 100" aria-hidden="true">
+        <defs>
+          <linearGradient id="ring-gradient" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" id="ring-stop-1"></stop>
+            <stop offset="1" id="ring-stop-2"></stop>
+          </linearGradient>
+        </defs>
+        <circle cx="50" cy="50" r="42" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="7"></circle>
+        <circle class="ring-progress" id="ring-progress" cx="50" cy="50" r="42" fill="none"
+                stroke="url(#ring-gradient)" stroke-width="7" stroke-linecap="round"></circle>
+      </svg>
+      <div class="ring-center">
+        <p class="ring-value" id="ring-value">0</p>
+        <p class="mono-label ring-sub" id="ring-sub">of 0 stars</p>
+        <p class="ring-pct" id="ring-pct">0% complete</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="album-card glass">
+    <div class="album-cover" id="album-cover"></div>
+    <div class="album-body">
+      <p class="mono-label album-eyebrow">Your best album</p>
+      <p class="album-name" id="album-name">—</p>
+      <p class="album-stat" id="album-stat">—</p>
+    </div>
+    <span class="album-spark">✦</span>
+  </div>
+
+  <div class="stat-tiles">
+    <div class="stat-tile glass">
+      <p class="stat-value" id="stat-streak">0</p>
+      <p class="mono-label stat-label">Best streak</p>
+    </div>
+    <div class="stat-tile glass">
+      <p class="stat-value" id="stat-points">0</p>
+      <p class="mono-label stat-label">Points</p>
+    </div>
+    <div class="stat-tile glass">
+      <p class="stat-value" id="stat-hints">—</p>
+      <p class="mono-label stat-label">Avg hints</p>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="../js/profile.js"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lyric Quiz</title>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/start.css">
+</head>
+<body class="page-start">
+
+<div class="screen start-screen">
+  <div class="hero">
+    <p class="mono-label hero-eyebrow">Lyric Quiz</p>
+    <h1>Guess the song.</h1>
+    <p class="hero-sub">One line at a time — the fewer you need, the more you score.</p>
+  </div>
+
+  <div class="artist-list glass" id="artist-list"></div>
+
+  <div class="start-footer">
+    <button type="button" class="start-footer-link" id="howto-link">How to play</button>
+    <span class="start-footer-sep" aria-hidden="true">·</span>
+    <a class="start-footer-link" href="html/profile.html">Your stats</a>
+  </div>
+</div>
+
+<div class="sheet-backdrop" id="howto-backdrop"></div>
+
+<section class="sheet glass" id="howto-sheet" role="dialog" aria-modal="true" aria-labelledby="howto-title">
+  <span class="sheet-handle" aria-hidden="true"></span>
+  <p class="mono-label sheet-title" id="howto-title">How to play</p>
+
+  <ol class="howto-steps">
+    <li>
+      <span class="howto-step-title">Pick an artist</span>
+      Their songs are laid out as a constellation — every star is one song.
+    </li>
+    <li>
+      <span class="howto-step-title">Tap a star</span>
+      You get the first line of its lyrics, one line at a time.
+    </li>
+    <li>
+      <span class="howto-step-title">Name the song</span>
+      Type the title. Capitals, punctuation and accents don't matter.
+    </li>
+    <li>
+      <span class="howto-step-title">Stuck?</span>
+      Reveal more lines for free, or reveal the album for a hint.
+      A ✦ beside a line holds a fact about it, and <span class="howto-chip">i</span> has more about the song.
+    </li>
+  </ol>
+
+  <div class="howto-scoring">
+    <p class="mono-label">Scoring</p>
+    <ul>
+      <li><b>2 points</b> for a solved song</li>
+      <li><b>1 point</b> if you revealed the album</li>
+      <li>Extra lyric lines are <b>free</b></li>
+    </ul>
+  </div>
+
+  <p class="howto-note">Your progress is saved in this browser, on this device.</p>
+
+  <button type="button" class="sheet-close" id="howto-close">Got it</button>
+</section>
+
+<script type="module" src="js/start.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lyric Quiz — Artist</title>
+<link rel="stylesheet" href="../css/fonts.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/artist.css">
+</head>
+<body class="page-artist">
+
+<div class="screen artist-screen">
+  <header class="screen-header">
+    <a href="../index.html" class="back-chevron" aria-label="Back">‹</a>
+    <div class="artist-title">
+      <h1 id="artist-name">&nbsp;</h1>
+      <p class="artist-substat" id="artist-progress-text">&nbsp;</p>
+    </div>
+    <div class="artist-dot" id="artist-dot"></div>
+  </header>
+
+  <div class="segmented volume-toggle" id="volume-toggle" hidden></div>
+
+  <div class="star-map-wrap glass">
+    <div class="constellation" id="constellation">
+      <svg class="connector-svg" id="connector-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"></svg>
+    </div>
+  </div>
+
+  <footer class="artist-footer">
+    <div class="progress-line">
+      <div class="track"><div class="fill" id="progress-fill"></div></div>
+      <span class="label" id="progress-label">0 / 0</span>
+    </div>
+    <p class="hint">Tap a star to reveal its lyric</p>
+  </footer>
+</div>
+
+<script type="module" src="../js/artist.js"></script>
+</body>
+</html>

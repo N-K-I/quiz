@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lyric Quiz — Guess the song</title>
+<link rel="stylesheet" href="../css/fonts.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/quiz.css">
+</head>
+<body class="page-quiz">
+
+<div class="screen quiz-screen">
+  <header class="screen-header">
+    <a href="artist.html" class="back-chevron" id="back-link" aria-label="Back">‹</a>
+    <p class="mono-label quiz-breadcrumb" id="quiz-breadcrumb">&nbsp;</p>
+    <button type="button" class="icon-button" id="info-button" title="More about this song" aria-label="More about this song">i</button>
+  </header>
+
+  <h1 class="quiz-question">Which song is this?</h1>
+
+  <div class="lyric-card glass">
+    <div class="lyric-card-head">
+      <p class="mono-label line-counter" id="line-counter">Line 1 of 1</p>
+      <p class="mono-label worth-label" id="worth-label">Worth 6 pts</p>
+    </div>
+    <div class="lyric-scroll-area">
+      <div class="lyric-lines" id="lyric-lines"></div>
+      <span class="lyric-scrollbar" id="lyric-scrollbar" aria-hidden="true"></span>
+    </div>
+    <div class="reveal-actions">
+      <div class="reveal-row" id="reveal-row">＋ Reveal next line</div>
+      <span class="reveal-divider" aria-hidden="true"></span>
+      <button type="button" class="reveal-album" id="reveal-album">♪ Reveal album</button>
+    </div>
+  </div>
+
+  <p class="quiz-feedback" id="quiz-feedback"></p>
+
+  <div class="quiz-spacer"></div>
+
+  <div id="unsolved-panel">
+    <form class="answer-form" id="answer-form">
+      <div class="answer-row">
+        <input type="text" id="answer-input" placeholder="Type the song title…" autocomplete="off">
+        <button type="submit" class="submit-button" aria-label="Submit">→</button>
+      </div>
+      <div class="answer-actions">
+        <button type="button" class="secondary-button" id="skip-button">Skip</button>
+        <button type="button" class="secondary-button" id="giveup-button">Give up</button>
+      </div>
+    </form>
+  </div>
+
+  <div class="solved-card" id="solved-card" hidden>
+    <p class="solved-title">Correct! ✦</p>
+    <p class="solved-song" id="solved-song"></p>
+    <p class="solved-meta" id="solved-meta"></p>
+    <button type="button" class="solved-next" id="solved-next">Next star →</button>
+  </div>
+</div>
+
+<!-- Lives at body level: any ancestor with backdrop-filter would become the
+     containing block for this fixed element and throw its position off. -->
+<div class="fact-tooltip" id="fact-tooltip" role="tooltip" hidden></div>
+
+<div class="fact-overlay" id="fact-overlay" hidden>
+  <div class="fact-modal glass">
+    <div class="fact-modal-head">
+      <p class="mono-label">More about this song</p>
+      <button type="button" class="icon-button" id="fact-close" aria-label="Close">×</button>
+    </div>
+    <div class="fact-modal-body" id="fact-modal-body"></div>
+  </div>
+</div>
+
+<script type="module" src="../js/quiz.js"></script>
+</body>
+</html>
