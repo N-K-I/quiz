@@ -256,9 +256,14 @@ h1 {
 /* Ends on `filter: none` rather than blur(0): a lingering filter value makes
    the element a containing block, which would trap fixed-position children
    (the fact tooltips) inside the scrolling lyric list. */
+/* Only opacity/transform animate — both are compositor-only properties the
+   browser can run off the main thread. The previous version also animated
+   `filter: blur()`, which forces per-frame repaint and is expensive enough
+   on mobile Safari to drop frames, which reads as a stutter/bounce rather
+   than smooth motion. */
 @keyframes lineIn {
-  from { opacity: 0; transform: translateY(12px); filter: blur(3px); }
-  to { opacity: 1; transform: none; filter: none; }
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
 }
 
 @keyframes popIn {
