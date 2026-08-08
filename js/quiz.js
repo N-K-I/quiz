@@ -191,6 +191,8 @@ async function init() {
     console.error(err);
   }
 
+  infoButton.hidden = extraFacts.length === 0;
+
   const volume = song.volume ?? 1;
   const star = starNumber(artist, song);
 
@@ -222,29 +224,37 @@ async function init() {
     }
   }
 
+  // Appends exactly the newly revealed line rather than wiping and rebuilding
+  // the whole list. Previously shown lines were being torn down and recreated
+  // on every reveal, which replayed their lineIn animation too — the visible
+  // "bounce" — instead of only the new line animating in.
+  let renderedLineCount = 0;
+
+  function appendLine(index) {
+    const div = document.createElement("div");
+    div.className = "lyric-line";
+
+    const textSpan = document.createElement("span");
+    textSpan.innerHTML = formatLyricLine(song.lines[index]);
+    div.appendChild(textSpan);
+
+    const fact = lineFacts[index];
+    if (fact) {
+      div.appendChild(buildFactBadge(fact));
+    }
+
+    lyricLinesEl.appendChild(div);
+    renderedLineCount += 1;
+  }
+
   function render() {
-    // Rebuilding the list destroys the star the tooltip was anchored to.
-    closeTooltip();
     lineCounterEl.textContent = `LINE ${revealedCount} OF ${song.lines.length}`;
     const worth = worthFor(albumRevealed);
     worthLabelEl.textContent = `WORTH ${worth} ${worth === 1 ? "PT" : "PTS"}`;
 
-    lyricLinesEl.innerHTML = "";
-    song.lines.slice(0, revealedCount).forEach((line, index) => {
-      const div = document.createElement("div");
-      div.className = "lyric-line";
-
-      const textSpan = document.createElement("span");
-      textSpan.innerHTML = formatLyricLine(line);
-      div.appendChild(textSpan);
-
-      const fact = lineFacts[index];
-      if (fact) {
-        div.appendChild(buildFactBadge(fact));
-      }
-
-      lyricLinesEl.appendChild(div);
-    });
+    while (renderedLineCount < revealedCount) {
+      appendLine(renderedLineCount);
+    }
 
     const allShown = revealedCount >= song.lines.length;
     revealRowEl.textContent = allShown ? "All lines revealed" : "＋ Reveal next line";
