@@ -1,0 +1,83 @@
+.credits-screen {
+  gap: 14px;
+  padding-bottom: 40px;
+}
+
+.credits-title {
+  flex: 1;
+  text-align: center;
+}
+
+/* Balances the back chevron so the title stays optically centred. */
+.header-spacer {
+  flex: none;
+  width: 24px;
+}
+
+.credits-intro {
+  margin: 4px 2px 0;
+  font-size: 13px;
+  font-weight: 300;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.credits-block {
+  border-radius: 20px;
+  padding: 16px 18px;
+}
+
+.source-list {
+  margin: 12px 0 0;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 8px 16px;
+  align-items: baseline;
+  font-size: 13.5px;
+}
+
+.source-list dt {
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.source-list dd {
+  margin: 0;
+  font-weight: 300;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.credits-block a {
+  color: var(--gold-light);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  text-decoration-thickness: 1px;
+}
+
+.credits-note {
+  margin: 12px 0 0;
+  font-size: 12.5px;
+  font-weight: 300;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.credits-takedown {
+  margin: 6px 2px 0;
+  font-size: 12px;
+  font-weight: 300;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.credits-takedown a {
+  color: rgba(233, 220, 174, 0.75);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+@media (min-width: 768px) {
+  .credits-screen {
+    max-width: 620px;
+  }
+}

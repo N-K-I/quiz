@@ -82,10 +82,10 @@ body.page-quiz::before {
     radial-gradient(72% 48% at 82% 102%, rgba(216, 192, 122, 0.14), transparent 60%);
 }
 
-body.page-profile::before {
+body.page-credits::before {
   background-image:
-    radial-gradient(84% 52% at 50% 12%, rgba(124, 92, 255, 0.22), transparent 60%),
-    radial-gradient(72% 48% at 78% 102%, rgba(216, 192, 122, 0.14), transparent 60%);
+    radial-gradient(84% 50% at 30% 10%, rgba(124, 92, 255, 0.18), transparent 60%),
+    radial-gradient(72% 48% at 82% 100%, rgba(216, 192, 122, 0.12), transparent 60%);
 }
 
 a {
@@ -172,8 +172,14 @@ h1 {
   cursor: pointer;
 }
 
-/* Segmented control — used for the profile artist switch and the
-   BTS volume switch, so both read as the same control. */
+/* Without this, the class's own `display: flex` (same specificity as the
+   browser's default [hidden] rule, but author styles win the tie) would
+   keep the button visible even with the hidden attribute set. */
+.icon-button[hidden] {
+  display: none;
+}
+
+/* Segmented control — used for the BTS volume switch. */
 .segmented {
   display: flex;
   gap: 6px;
