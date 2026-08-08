@@ -77,6 +77,7 @@ function buildFactBadge(fact) {
 // Custom scroll indicator: the native bar is hidden in CSS, this one fades in
 // while the lyric list is being scrolled and fades out once it settles.
 let scrollbarTimer = null;
+let userIsScrolling = false;
 
 function updateScrollbar() {
   const viewport = lyricLinesEl.clientHeight;
@@ -87,16 +88,29 @@ function updateScrollbar() {
     return;
   }
 
+  // Geometry is kept current even while hidden, so the indicator is already
+  // in the right place the instant it does appear.
   const thumb = Math.max(24, viewport * (viewport / content));
   const travel = viewport - thumb;
   const progress = lyricLinesEl.scrollTop / (content - viewport);
 
   scrollbarEl.style.height = `${thumb}px`;
   scrollbarEl.style.transform = `translateY(${progress * travel}px)`;
-  scrollbarEl.classList.add("visible");
 
+  // Only surface it for scrolling the user actually performed — the
+  // auto-scroll after revealing a line must not flash it.
+  if (!userIsScrolling) return;
+
+  scrollbarEl.classList.add("visible");
   clearTimeout(scrollbarTimer);
-  scrollbarTimer = setTimeout(() => scrollbarEl.classList.remove("visible"), 700);
+  scrollbarTimer = setTimeout(() => {
+    scrollbarEl.classList.remove("visible");
+    userIsScrolling = false;
+  }, 700);
+}
+
+function markUserScrolling() {
+  userIsScrolling = true;
 }
 
 let openFactIcon = null;
@@ -151,6 +165,13 @@ document.addEventListener("click", (event) => {
 window.addEventListener("resize", closeTooltip);
 document.addEventListener("scroll", closeTooltip, true);
 lyricLinesEl.addEventListener("scroll", updateScrollbar, { passive: true });
+
+// Flags that the scrolling about to happen came from the user, not from the
+// programmatic scroll-to-bottom on reveal. Touch is flagged on start so iOS
+// momentum keeps the indicator up until it settles.
+["wheel", "touchstart", "touchmove", "pointerdown"].forEach((type) => {
+  lyricLinesEl.addEventListener(type, markUserScrolling, { passive: true });
+});
 
 if (!artistId || !songId) {
   lyricLinesEl.textContent = "No song selected.";
