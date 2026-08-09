@@ -266,8 +266,8 @@ h1 {
    on mobile Safari to drop frames, which reads as a stutter/bounce rather
    than smooth motion. */
 @keyframes lineIn {
-  from { opacity: 0; transform: translateY(10px); }
-  to { opacity: 1; transform: none; }
+  from { opacity: 0; transform: translateY(12px); filter: blur(3px); }
+  to { opacity: 1; transform: none; filter: none; }
 }
 
 @keyframes popIn {

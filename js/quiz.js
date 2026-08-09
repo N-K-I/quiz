@@ -267,12 +267,11 @@ async function init() {
     if (revealedCount < song.lines.length) {
       revealedCount += 1;
       render();
-      // Instant, not smooth: the browser's scroll animation and the new
-      // line's own lineIn animation were running at once, two independent
-      // motions with different timing fighting each other — that was the
-      // bounce. Snapping the scroll position puts the line in its final
-      // spot immediately; lineIn is then the only motion the user sees.
-      lyricLinesEl.scrollTop = lyricLinesEl.scrollHeight;
+      const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      lyricLinesEl.scrollTo({
+        top: lyricLinesEl.scrollHeight,
+        behavior: reduceMotion ? "auto" : "smooth",
+      });
     }
   }
 

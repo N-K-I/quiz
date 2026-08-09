@@ -73,6 +73,17 @@
   display: none;
 }
 
+/* Landing strip for the incoming line's 12px translate. A real layout box
+   rather than padding-bottom, because bottom padding isn't reliably counted
+   in scrollHeight across browsers. The negative margin cancels the flex gap,
+   so it costs 14px of trailing space, not 26px. */
+.lyric-lines::after {
+  content: "";
+  flex: none;
+  height: 14px;
+  margin-top: -12px;
+}
+
 .lyric-scrollbar {
   position: absolute;
   top: 0;
