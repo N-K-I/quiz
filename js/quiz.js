@@ -217,7 +217,7 @@ async function init() {
       revealAlbumButton.append(caption, name);
     } else if (!album) {
       revealAlbumButton.disabled = true;
-      revealAlbumButton.textContent = "No album on file";
+      revealAlbumButton.textContent = "No album";
       revealAlbumButton.title = "This song has no album in lyrics.json yet";
     } else {
       revealAlbumButton.textContent = "♪ Reveal album";
@@ -338,7 +338,10 @@ async function init() {
 
   revealRowEl.addEventListener("click", revealNextLine);
   revealAlbumButton.addEventListener("click", revealAlbum);
-  skipButton.addEventListener("click", revealNextLine);
+
+  // Unlike Give up, Skip doesn't show the answer or affect the streak — it's
+  // just "not now", not a failed attempt.
+  skipButton.addEventListener("click", goToNextSong);
 
   input.addEventListener("input", () => {
     feedbackEl.textContent = "";

@@ -19,10 +19,10 @@
           "title": "Mikrokosmos",
           "album": "Map of the Soul: Persona",
           "lines": [
-            "The lights of the city,\nthe stars of this city.\nI think about the night sky\nthat I looked upon when young",
+            "The lights of the city, the stars of this city.\nI think about the night sky\nthat I looked upon when young.",
             "In one person, there is one history.\nIn one person, there is one star.",
             "Perhaps the reason\nthis night looks so beautiful\nis not because of these stars or lights,\nbut us.",
-            "<Shine, dream, smile>"
+            "<Shine, dream, smile>."
           ],
           "volume": 1
         },
@@ -32,9 +32,9 @@
           "album": "Love Yourself: Tear",
           "lines": [
             "A flower that looks like you bloomed\nin the garden of loneliness.",
-            "I can't come closer to you\nI don't have a name to be called by\n<You know that I can't>\n<Show you me>,\n<Give you me>",
+            "I can't come closer to you\nI don't have a name to be called by\n<You know that I can't>\n<show you me>, <give you me>.",
             "The only thing I can do\nin this garden, in this world\nis to grow a pretty flower\nthat resembles you.",
-            "But I know that I can't ever do this.\nI can't show you\nmy miserable self.\nSo, once again\nI put on a mask\nto go and see you.",
+            "But I know that I can't ever do this.\nI can't show you my miserable self.\nSo, once again,\nI put on a mask to go and see you.",
             "<But I still want you>."
           ],
           "volume": 1
@@ -57,7 +57,7 @@
           "album": "2 cool 4 school",
           "lines": [
             "Okay, mom,\nI'm going to the library now.",
-            "on every repetitive day,\nadults and parents forcefully keep instilling\nconfined dreams to me.\nNo. 1 dream job…\na government employee?",
+            "On every repetitive day,\nadults and parents forcefully keep instilling confined dreams to me.\nNo. 1 dream job…\na government employee?",
             "Hey, what's your dream?",
             "It's a lie, <you're such a liar>!\n<See me, see me ya>, you're a hypocrite.\nWhy do you keep telling me\nto go on a different path?\nHey, take care of your own business!"
           ],
@@ -79,7 +79,7 @@
         {
           "id": 7,
           "title": "Coffee",
-          "album": "ORUL8,2?",
+          "album": "O!RUL8,2?",
           "lines": [
             "Girl, I debuted.\nThis one sentence\nshould tell enough, right?",
             "My half-moon eye smile\nthat I used to show only to you,\nI put it on my face again these days.",
@@ -108,7 +108,7 @@
           "album": "Map of the Soul: 7",
           "lines": [
             "What do you think,\nare you getting the idea?\nIs it not enough yet?",
-            "Mix the colors in your palette.\nFor you, I will be new\nevery day.\nBeing the same\nall the time is not fun.",
+            "Mix the colors in your palette.\nFor you, I will be new every day.\nBeing the same all the time is not fun.",
             "<Let me know your type>.\nYou can pick and use one of me.\n[...]\nWhich of me do you want?",
             "<I can be your genie>,\n<how about Aladdin>?"
           ],
@@ -117,12 +117,13 @@
         {
           "id": 10,
           "title": "We On",
-          "album": "ORUL8,2?",
+          "album": "O!RUL8,2?",
           "lines": [
             "Everyone's number 1 object of interest.\nIt's too early to be awed,\nwait and see my future.",
             "Keyboard warriors, try harder.\nYeah, look down on me like that.\nProving you wrong is my hobby.",
+            "I don't know you and you don't know me.\nWould you please shut up?\nDon't worry about me,\nI'm doing better than you.\nIt'll continue to be like that.",
             "<Yeah, I wanna be the one>,\n<not number one but only one>.",
-            "I don't know you and you don't know me.\nWould you please shut up?\nDon't worry about me,\nI'm doing better than you.\nIt'll continue to be like that.\nThis isn't some kind of joke.\n<I promise ya...>"
+            "This isn't some kind of joke.\n<I promise ya...>"
           ],
           "volume": 1
         },
@@ -131,8 +132,8 @@
           "title": "Jamais Vu",
           "album": "Map of the Soul: Persona",
           "lines": [
-            "A gamer\nwho lacks the skills,\nyeah, right, I can’t control myself.",
-            "If this was a game,\nit would be all good if I load it again.\nBut I guess I gotta deal\nwith this <real world>.",
+            "A <gamer>, who lacks the skills,\nyeah, right, I can’t <control> myself.",
+            "If this was a game,\nit would be all good if I <load> it again.\nBut <I guess I gotta deal with this>\n<real world>.",
             "<Please give me a remedy>.\nA <remedy> that will make\nmy stopped heart beat again."
           ],
           "volume": 1
@@ -140,12 +141,13 @@
         {
           "id": 12,
           "title": "N.O",
-          "album": "ORUL8,2?",
+          "album": "O!RUL8,2?",
           "lines": [
-            "A nice house, a nice car,\ncould such things really bring happiness?\nThe adults tell me\nthat the suffering lasts only momentarily now,\nthat I should endure it a little more,\nthat I should do what I want to do later.",
+            "A nice house, a nice car,\ncould such things really bring happiness?\nThe adults tell me that the suffering\nlasts only momentarily now,\nthat I should endure it a little more,\nthat I should do what I want to do later.",
             "Pressured to be number one,\nthe students become double agents\nbetween dream and reality.\nWho are the ones\nthat made us into studying machines?",
             "Don't live your life being trapped\nin someone else's dream.",
-            "<In Seoul to the SKY>"
+            "<In Seoul to the SKY>",
+            "<We roll, we roll, we roll>"
           ],
           "volume": 1
         },
@@ -155,9 +157,9 @@
           "album": "Skool Luv Affair",
           "lines": [
             "Dad, how on earth did you\nconfess your heart to mom?\nShould I try writing a letter?",
+            "I want to be your lover.\nWhy don't you know my heart for you?\nI want to be your lover.\nI'm going to be your man, wait and see.",
             "On the outside, you're a <bad bad girl>,\non the inside,\nyou're even more of a <bad bad girl>.\nYou're going to regret it\nif you miss a guy like me.\nYour behavior, checking my message\nbut not pressing keys to reply.",
-            "I want to be your lover.\nWhy don't you know\nmy heart for you?\nI want to be your lover.\nI'm going to be your man,\nwait and see.",
-            "<Say what you want>,\n<say what you want>.\nWhat is it that you really want?"
+            "<Say what you want>, <say what you want>.\nWhat is it that you really want?"
           ],
           "volume": 1
         },
@@ -168,14 +170,15 @@
           "lines": [
             "You're like a completed puzzle\nof my ideal type.",
             "I picture our future\nwith you who's like that.\nA pair of kids' sneakers\nbetween our matching shoes.",
-            "<You're my>\n<Miss Right, Miss Right>,\n<If I don't have you that's a>\n<miss, right>?"
+            "<Yes, you’re my only girl>,\nyou’re the best to me.\nThat person who I thought would only exist in movies.\nEven the weather is perfect,\nit feels like I’m perfect with you.\nShall we walk together?",
+            "<You're my Miss Right, Miss Right>.\n<If I don't have you that's a miss, right>?"
           ],
           "volume": 1
         },
         {
           "id": 15,
           "title": "Whalien 52",
-          "album": "The most beautiful moment in Life",
+          "album": "The Most Beautiful Moment in Life",
           "lines": [
             "This one endless signal\nwill reach, someday,\neven the other side of the earth.",
             "The attention on me is only there\nwhen I breathe\nabove the water surface.",
@@ -187,7 +190,7 @@
         },
         {
           "id": 16,
-          "title": "2! 3! (Still wishing there will be more good days)",
+          "title": "2!3!",
           "album": "Wings",
           "lines": [
             "\"I haven’t heard your music,\nbut it must suck since you’re idols.\nI haven’t read them but I know\nI don’t like your lyrics.\"",
@@ -200,7 +203,7 @@
         {
           "id": 17,
           "title": "Still with you",
-          "album": "",
+          "album": "Soundcloud Release",
           "lines": [
             "I'd like to paint a beautiful purple color.",
             "That day, that moment,\nif I had known\nthat if it would be like this,\nI would've kept more of them\nin my memories.",
@@ -217,18 +220,20 @@
           "lines": [
             "I remember the time,\naround my grade-school days,\nwhen I became taller than you.",
             "I neglected you,\nwho I had adored so much.\nThe image of you being abandoned\nwith dust piling\non your once-shiny keys.",
-            "A brown piano that's sitting\nin the corner of my memory.\nA brown piano that's sitting\nin the corner of my childhood home."
+            "I had been gone for a long time,\nbut you still accepted me with no repulsion.\n<Without you, I’m nothing>.\nThe morning we greeted together after dawn\nDon’t let go of my hand forever\nbecause I won’t let go of you either.",
+            "A brown <piano> that's sitting\nin the corner of my memory.\nA brown <piano> that's sitting\nin the corner of my childhood home."
           ],
           "volume": 1
         },
         {
           "id": 19,
-          "title": "Sea",
-          "album": "Love Yourself: Her",
+          "title": "21st Century Girl",
+          "album": "Wings",
           "lines": [
-            "This place that I thought was the sea\nwas actually a desert,\nand our second name was\n'idols from a small agency\nwith no connections'.",
-            "To fill in for someone was our dream/\nsomeone's empty spot was our dream.",
-            "The desert we feared got filled\nwith our blood, sweat, and tears\nto become the sea."
+            "You’re passing by, and the guys say:\n\"<Oh yeah>, who’s that girl? Who is she?\"\nThey lose their mind, and the girls say:\n\"Wait, who’s this girl? Who is she?\"",
+            "<Tell em you’re my lady> go and tell em.\nNo matter what others say,\nno matter what the world says,\nyou’re the best to me just the way you are.",
+            "<You worth it>, <you perfect>,\n<deserve it>, <just work it>\nYou look elegant, elegant\nand you’re <pretty>, <pretty>.",
+            "<Live your life>, <live your life>,\n<come on baby>.\n<You don’t mind>, <you don’t mind>,\n<that new lady>."
           ],
           "volume": 1
         },
@@ -237,12 +242,14 @@
           "title": "Pied piper",
           "album": "Love Yourself: Her",
           "lines": [
-            "This song is a prize\nthat I'm giving to you.",
-            "You know it's already started\nat the moment\nyou hear that sound.",
-            "I test you\nlike the forbidden fruit\nyou're attracted to,\nknowing what it means.",
+            "This song is a prize that I'm giving to you.",
+            "You know it's already started\nat the moment you hear that sound.",
+            "I test you like the forbidden fruit\nyou're attracted to,\nknowing what it means.",
             "If perhaps I'm ruining you,\nwould you forgive me?\nBecause you can't live without me\nand I know it all.",
-            "Follow the sound of the pipes,\nfollow this song.\nThough I'm a bit dangerous,\nI'm too sweet.\nI came to rescue you,\nI came to ruin you.\nYou're the one who called me,\nsee, I'm sweet.",
-            "Your parents and boss hate me.\nVideos you've already watched,\nvarious photos, Twitter, V App, Bon Voyage-\nStop, analyze the music video later.\nYou already have a lot of my photos\nin your room anyway."
+            "Now stop watching\nand study for your exam.\nYour parents and boss hate me.\nVideos you've already watched,\nvarious photos, Twitter, V App, Bon Voyage-\nStop, analyze the music video later.\nYou already have a lot of my photos\nin your room anyway.",
+            "Come here, I’m your <paradise>.\n<Can’t close your eyes>,\n(<Can’t close your eyes>)\nEven if you try to resist,\nyou won’t be able to help it.\nJust close your eyes\nand listen to it closely.",
+            "Follow the sound of the pipes,\nfollow this song.\nThough I'm a bit dangerous,\nI'm too sweet.\nI came to rescue you,\nI came to ruin you.\nYou're the one who called me,\nsee, I'm sweet."
+            
           ],
           "volume": 1
         },
@@ -253,8 +260,7 @@
           "lines": [
             "It makes me dizzy when you smile.\nCould you please be careful?",
             "They are well-hidden\nbut appear when you smile.\nWhere would they be from? [...]\nWere they a mistake left by an angel?",
-            "<But I love it anyway anyway anyway>.",
-            "Were they a mistake left by an angel?"
+            "<But I love it anyway anyway anyway>."
           ],
           "volume": 1
         },
@@ -289,7 +295,7 @@
           "album": "Love Yourself: Answer",
           "lines": [
             "If it was love,\nand if it is the word love itself,\nwould there be any need to repeat it?",
-            "There has never been a\nparalleled balance\nfrom the beginning.",
+            "There has never been a\nparalleled balance from the beginning.",
             "We continue to awkwardly pass\nthe buck and end up\nbecoming exhausted, ironically\nreaching the paralleled balance.\nAy, this is not the kind of\nbalance that I wanted.",
             "Let's not read each other's face\ntrying to figure out\nwho's going to get off or not.\nLet's now make the decision\nwhether to get off or not.\nA repetitive game...now, stop."
           ],
@@ -304,8 +310,9 @@
             "I, too, used to be your star.\nYou must feel nice to be the light.\nAll I do is to receive you.",
             "Would it be really\nthat you’ve found Eris?\nTell me, how am I,\nin any way, worse than that moon?",
             "Once belonged to the solar system,\n(you erased me, you forgot me).\nIt’s not much different from yesterday.\nIn the same daily life,\na day so typical to the point it’s scary,\nonly you’re missing.",
-            "Without a name to myself,\nI still orbit around you.\n[…]\nA number\nthat’s hard for you to remember.",
-            "My cold heart is at -248 degrees [Celsius].\nIt stopped on the day you erased me."
+            "My cold heart is at -248 degrees [Celsius].\nIt stopped on the day you erased me.",
+            "Without a name to myself,\nI still orbit around you.\n[…]\nA number\nthat’s hard for you to remember."
+
           ],
           "volume": 1
         },
@@ -328,7 +335,8 @@
           "lines": [
             "I always wonder\nwhether it's possible\nthat I'm still in the dream.",
             "Our name, that everyone laughed at,\nthat we were once embarrassed by\nThis is a proof made of iron:\n<Bullet-proof>.",
-            "After seven winters and springs,\nat the tips of our fingers interlocked,\n<Yeah we got to heaven>."
+            "After seven winters and springs,\nat the tips of our fingers interlocked,\n<Yeah we got to heaven>.",
+            "<Tell me your every story>, <tell me why you don’t stop this>.\n<Tell me why you still walkin’>, <walkin’ with us>."
           ],
           "volume": 1
         },
@@ -364,7 +372,7 @@
           "album": "Arirang",
           "lines": [
             "\"What was so different about you?\",\nthey keep asking.\nAnd I tell them, I don’t know either.",
-            "We’re just seven human beings\n<You said we changed>? <We feel the same>.",
+            "We’re just seven human beings.\n<You said we changed>? <We feel the same>.",
             "<Everybody hears the story that they wanna>.\n\"This is how they made it, I’m right.\"",
             "<We're just big boys a.k.a 촌놈>.",
             "<I can show you love, I can show you>.\n<If you wanna know me, what can I do for you>?"
@@ -404,6 +412,7 @@
             "You can point your fingers at me,\nI don’t care at all,\nwhatever your reason to hate me is.",
             "<I’m so fine wherever I go>.\nThough sometimes\nI go around the long way.\n<It’s okay>, I’m happy in this moment.",
             "<I know what I am>,\n<I know what I want>,\n<I never gon’ change>,\n<I never gon’ trade>.",
+            "<I love myself>, <I love my fans>,\n<love my dance and my what>?",
             "<You can't stop me loving myself>."
           ]
         },
@@ -413,7 +422,7 @@
           "album": "The Most Beautiful Moment in Life",
           "volume": 2,
           "lines": [
-            "Live as you like,\nyour life is yours anyway.\nDon’t try too hard,\nit’s okay to lose.",
+            "Live as you like, your life is yours anyway.\nDon’t try too hard, it’s okay to lose.",
             "<When I wake up in my room>,\nI don’t have anything.\nOnce the sun sets down,\nI stumble around.\nI’m out of my mind,\nI’m like an insane guy.",
             "<Hey, burn it up>,\nas if you’re going to burn everything.",
             "<Errbody say la la la la la>",
@@ -438,7 +447,7 @@
           "album": "Dark & Wild",
           "volume": 2,
           "lines": [
-            "This is just for tasting,\nstill a snack.\nMy rap is a Korean meal\nthat fills your stomach.",
+            "This is just for tasting, still a snack.\nMy rap is a Korean meal\nthat fills your stomach.",
             "<Back yourself and look at the mirror>.",
             "<I got by the name of Monster>,\n<welcome to the monster plaza>.\n<This a cypher, I'm a rider>,\n<imma ride it like a biker. Oh s§$%!>"
           ]
@@ -451,7 +460,7 @@
           "lines": [
             "I'm always thankful\nthat there's nothing\nthat I earned easily.\nWhy do you blame me\nfor your mediocre life?",
             "<Back back to the basic>,\n<microphone check>...",
-            "Though you hate me, <YOU KNOW ME>\nI don't know you <BUT YOU KNOW MY NAME>",
+            "Though you hate me, <you know me>\nI don't know you <but you know my name>",
             "<Ya playa haters>,\n<you should love yourself>."
           ]
         },
@@ -461,13 +470,12 @@
           "album": "The Most Beautiful Moment in Life",
           "volume": 2,
           "lines": [
-            "I want to breathe,\nI hate this night.\nI want to wake up,\nI hate being in the dream.\nTrapped in myself, I’m being dead.",
+            "I want to breathe, I hate this night.\nI want to wake up,\nI hate being in the dream.\nTrapped in myself, I’m being dead.",
             "Listen to my heartbeat.\nIt’s calling you on its own will,\nbecause in this pitch-black darkness,\nyou’re shining like this.",
             "I knew that the salvation called you\nis a part of my life and the only hand\nto embrace my pain.\n<The best of me>, I have only you.",
             "<Don’t wanna be lonely>,\n<just wanna be yours>.",
-            "Please reach your hand to me.\n<I need your love before I fall, fall>.",
-            "Thank you for making me be me,\nfor making me fly,\nfor giving someone like me wings,\nfor straightening my frowning face,\nfor breaking the suffocating shell surrounding me,\nfor waking me up who lived in my dreams only."
-          ]
+            "Please reach your hand to me.\n<I need your love before I fall, fall>."
+            ]
         },
         {
           "id": 39,
@@ -475,7 +483,7 @@
           "album": "Love Yourself: Answer",
           "volume": 2,
           "lines": [
-            "I open my eyes under the painfully blue sky.\nSunshine raining down on me\nmakes me feel dizzy.\nI breathe in fully, and my heart pounds.\nI can feel it so easily that I'm alive.",
+            "I open my eyes\nunder the painfully blue sky.\nSunshine raining down on me\nmakes me feel dizzy.\nI breathe in fully, and my heart pounds.\nI can feel it so easily that I'm alive.",
             "Though my cold heart\nhas forgotten how to call you,\nI'm not lonely' it's okay, it's okay.\nThough the darkness on a pitch-black night\nshakes my dream that is asleep,\nI'm not afraid' it's okay, it's okay,",
             "Now I'll let go of your hand,\n<I know I'm all mine, mine, mine>.\nI won't feel sad anymore,\n<I could see the sunshine, shine, shine>."
           ]
@@ -498,7 +506,7 @@
           "album": "BE",
           "volume": 2,
           "lines": [
-            "There are more than\n400 different\ndiseases of the mind out there.\nThere shouldn't be that many\nwho don't fit into any of those.\nIs it the world or me who's diseased?",
+            "There are more than 400 different\ndiseases of the mind out there.\nThere shouldn't be that many\nwho don't fit into any of those.\nIs it the world or me who's diseased?",
             "<Everyday>, I comfort myself.\nWe're all just the same humans,\n<ain't so special>.",
             "<Sick & tired>,\n<but I don't wanna mess up>\n<cause life goes on>."
           ]
@@ -517,7 +525,7 @@
         {
           "id": 43,
           "title": "Heartbeat",
-          "album": "",
+          "album": "BTS World OST",
           "volume": 2,
           "lines": [
             "Meeting you feels\nlike an episode of a drama\ncreated by the universe.",
@@ -532,7 +540,8 @@
           "volume": 2,
           "lines": [
             "How can we compete\nin the same sport\nwhen my legs are shorter?\nThey say,\n\"It’s fair, if the field is the same!\".",
-            "Saying that it’s my fault,\nyou’re kidding, right?\nSaying that this is fair,\noh are you crazy?\nSaying that this is justice,\n<you mu' be kiddin’ me>!"
+            "Change the rules <change change>.\nThe storks want to <maintain>[the rules].\nBut I can’t let them have it <BANG BANG>,\nThis is not normal, this is not normal.",
+            "Saying that it’s my fault,\nyou’re kidding, right?\nSaying that this is fair,\noh, are you crazy?\nSaying that this is justice,\n<you mu' be kiddin’ me>!"
           ]
         },
         {
@@ -577,10 +586,12 @@
           "album": "Skool Luv Affair",
           "volume": 2,
           "lines": [
-            "Even if you collapse\noh don’t run back, never.\nBecause the dawn before the sunrise\nis the darkest.",
-            "This is not a stop,\nbut a pause for a brief rest\nin your life.",
+            "Even if you collapse\noh don’t run back, <never>.\nBecause the dawn before the sunrise\nis the darkest.",
+            "This is not a stop,\nbut a pause for a brief rest in your life.",
             "Every day repeats itself like\n<Ctrl C>\n<Ctrl V>",
-            "Follow your dream\nlike <breaker>."
+            "Tomorrow,\nthat we’ve waited for so badly,\nsoon becomes the name of yesterday as we open our eyes.",
+            "If you keep spacing out,\nyou’ll be swept away,\n<if you ain’t no got the guts, trust>.",
+            "Follow your dream <like breaker>.\n Even if you crash, oh <better>."
           ]
         },
         {
@@ -601,10 +612,12 @@
           "album": "You never walk alone",
           "volume": 2,
           "lines": [
-            "Light shines through the darkness.",
             "We couldn’t fail\nbecause we believed in each other.",
+            "Someday flowers will fall,\nbut that day is not this day.\nIt is <too good> of a <day> to die.",
             "If you can’t fly, then run.\nIf you can’t run, then walk.\nIf you can’t walk, then crawl.\nEven if you have to crawl, gear up!",
-            "<extra + ordinary>"
+            "Ready! Aim! Fire!",
+            "<Too hot>, doublin’ my success.\n<Too hot>, tumbling on the chart.",
+            "<Today we fight!>"
           ]
         },
         {
@@ -663,11 +676,11 @@
           "volume": 2,
           "lines": [
             "Nonhyeon 100m, our place.\nWhen school ends,\nthe company <calls>. (Okay, okay)\nAh, I’ll be over right now,\nplease don’t send me home.",
-            "In the Nonhyeon-dong studio\nleaking on a rainy day,\nI would drink soju\nwithout any snacks,\ncomplain about life and tell myself,\n\"You’re all done for if I make it\".",
+            "In the Nonhyeon-dong studio\nleaking on a rainy day,\nI would drink soju without any snacks,\ncomplain about life and tell myself,\n\"You’re all done for if I make it\".",
             "The reason for Bangtan’s success?\nI don’t know either, why in the world\nwould such a thing exist?\nIt’s just that we all ran strenuously.\nIt’s just that we ran,\nno matter what others said.",
             "Above a running man is a flying man,\nabove whom there is running Bangtan,\n<let’s go>!",
-            "<If we live fast, let us die young>.",
-            "Comfort, <got them>.\nPrinciples, <got them>.\n<Good music, got them>.\n<Good team? Goddamn>!"
+            "Comfort, <got them>.\nPrinciples, <got them>.\n<Good music, got them>.\n<Good team? Goddamn>!",
+            "<If we live fast, let us die young>."
           ]
         },
         {
@@ -693,7 +706,7 @@
             "I’m sorry, I’m a little late.\nYou’ve been doing well without any troubles, right?\nWe, starting again,\nlet us never part away again.",
             "I don’t care, if I suffer in pain and cry again, <can I, I>?\nIf it’s for you, I don’t mind anything, <my savior>.",
             "<You’ll never love me like the way you did before>.\n<But would you open up if I knocked on your door>?",
-            "<I just wanna say I’m sorry>,\nI just hate myself like this\n<Yeah, I’m lost, can I come over>?"
+            "<I just wanna say I’m sorry>,\nI just hate myself like this.\n<Yeah, I’m lost, can I come over>?"
 
           ]
         },
@@ -717,7 +730,7 @@
           "volume": 2,
           "lines": [
             "Yeah, I hate you. Though you left,\nI haven’t forgotten you, not even a day.\nTo be honest, I miss you,\nbut I’ll erase you now,\nbecause doing so hurts me less\nthan resenting you.",
-            "I miss you.\nHow much longer should I wait\nand how many sleepless nights\nshould I spend\nbefore I get to see you?",
+            "I miss you.\nHow much longer should I wait\nand how many sleepless nights\nshould I spend before I get to see you?",
             "If I was a fluttering snowflake,\nI would be able to reach you\na little faster.",
             "The morning will come again,\nbecause no darkness or no season\ncan last forever.\nIt seems like\nthe cherry blossoms are blooming.\nThis winter is also coming to its end.",
             "<You know it all>,\n<you’re my best friend>."
@@ -748,8 +761,11 @@
           "title": "Sweet Lies",
           "album": "The War: The Power of Music",
           "lines": [
-            "Because the truth\nhurts more than a lie,\nyou cover your ears\nwith your hands",
-            "I don't wanna hurt you either.\nThis is the only way we can be.\nIf I can have you by my side\nby doing this,\nI do it again\nbecause I have no choice.",
+            "Because the truth hurts more than a lie,\nyou cover your ears with your hands.",
+            "I don't wanna hurt you either.\nThis is the only way we can be.\nIf I can have you by my side by doing this,\nI do it again because I have no choice.",
+            "I keep trying to push you away.\n<Had to tell you that I lie to you>,\n<but you know I’m a pretender>.",
+            "You pretend not to hear my warnings.\n<Let me tell you what’s on my mind>.\n<Sorry, I can’t be that guy.>",
+            "I don’t give you my heart easily.\nI melt you with sweet lies\n<like a hot cocoa in the winter>.",
             "Even if it's a lie\nI'll make you happy\nwith the sweetest lie in the world."
           ],
           "volume": 1
@@ -759,8 +775,9 @@
           "title": "Artificial Love",
           "album": "Ex'Act",
           "lines": [
-            "Our relationship was superficial,\nyour romance is calculated.",
-            "Tell me, what is the truth\nand what is a lie?\n<Can't trust this>.",
+            "Our relationship was superficial,\nyour romance is calculated\nand that’s your limit.\nSenses are distorted\nand the borderline of reality is unclear.",
+            "I know it’s not right,\nbut I still come looking for you.\nI know that this isn’t meant to be,\nbut I don’t want to give up.\n<Now you wanna play me>.",
+            "(<She don’t love me>)[...]\nTell me, what is the truth\nand what is a lie?\n<Can't trust this>.",
             "<You got that>\nfake smile, fake tears, fake love."
           ],
           "volume": 1
@@ -772,31 +789,35 @@
           "lines": [
             "You said I was your future,\nam I now just your past?",
             "You'll love me forever,\nthat's what you said,\nthat's what you said to me.",
+            "The bet I placed on you failed in the end.\nA race I was running on my own.\n<Honey, look at me now>.\nAll that comes back is an echo without answer.",
             "I'm scared I'll be left to drift\nin a universe without you.",
-            "Your weight is still drawing me in."
+            "I’m still waiting for you.\nMy heart will always draw you in like <gravity>."
           ],
           "volume": 1
         },
         {
           "id": 4,
           "title": "Lotto",
-          "album": "Ex'Act",
+          "album": "Lotto",
           "lines": [
-            "The other people have their popcorn,\nwaiting to see what happens with us.",
+            "Pretending not to be interested,\navoiding your eyes.\nPlease understand, I have to go all-in.",
             "You're my luck,\nyou make me throw my heart\ninto a thread-like chance.",
-            "<We're going crazy>,\n<my lucky lady>."
+            "The other people have their <popcorn>,\nwaiting to see what happens with us.",
+            "<I don’t need no money>, I just need you.",
+            "<We're going crazy, my lucky lady>.",
+            "<Lipstick>, <Chateau>, wine <color> (Lalalala)\nWhite <champagne>, bubble <shower> (Lalalala)"
           ],
           "volume": 1
         },
         {
           "id": 5,
           "title": "Exodus",
-          "album": "",
+          "album": "Exodus",
           "lines": [
             "No matter what I do,\nI can only hear you.\nCaptivated without space to rest.",
             "You shine like\na clear glass castle wall jewel.\nI've trapped myself in you.",
-            "Past your arms that trapped me,\ninto that path.\nToward that light,\nI'll escape from you.",
-            "This is all a dream,\nyou're a cruel <queen>,\nbecause you hid thorns\nbehind that beauty.\n<Dangerous, dangerous>,\n<she's so dangerous>."
+            "Past your arms that trapped me,\ninto that path.\nToward that light, I'll escape from you.",
+            "This is all a dream, you're a cruel <queen>,\nbecause you hid thorns behind that beauty.\n<Dangerous, dangerous>,\n<she's so dangerous>."
           ],
           "volume": 1
         },
@@ -806,9 +827,10 @@
           "album": "Ex'Act",
           "lines": [
             "I can see curiosity in your eyes,\nyou're already interested.",
-            "I'll knock,\nso will you let me in?\nI'll give you a hidden thrill.",
+            "You’re beautiful, my <goddess>.\nBut you’re closed up, <yeah yeah>.\nI'll knock,\nso will you let me in?\nI'll give you a hidden thrill.",
             "Everyone's afraid of me,\n<so I'm untouchable man>.",
-            "<I'm sorry>,\n<you make me so crazy>,\n<You know you do>."
+            "<I'm sorry>,\n<you make me so crazy>,\n<You know you do>.",
+            "<I’m creeping in your heart, babe>."
           ],
           "volume": 1
         },
@@ -817,21 +839,23 @@
           "title": "Obsession",
           "album": "Obsession",
           "lines": [
-            "I'm gonna end this nightmare\nof being chased.",
-            "<Thousand nights>,\nTrying cover up the truths.\n<I don't think so>.\nThrow away those empty dreams.\n<I don't think so>.\n<Shut up and go away>.",
-            "<Oh, you're the bad dream kill>.",
-            "You cover my eyes.\n<I don't think so>.\nWho are you to dig into me?\n<I don't think so>.\nYou think you know me?\n<I don't think so>."
+            "<One night> what I saw in the darkness,\nwas the strange shadow that chased after me.",
+            "Your voice whispers endlessly.\n<Oh, you’re the bad dream kill>.\nYou keep possessing and calling me,\nto come to where you are.",
+            "You cover my eyes.\n<I don't think so>.\nWho are you to dig into me?\n<I don't think so>.\nYou think you know me?\n<I don't think so>.",
+            "<Thousand nights>,\nTrying cover up the truths.\n<I don't think so>.\nThrow away those empty dreams.\n<I don't think so>.\n<Shut up and go away>."
             
           ],
           "volume": 1
         },
         {
           "id": 8,
-          "title": "Been through",
-          "album": "Universe",
+          "title": "Call Me Baby",
+          "album": "Exodus",
           "lines": [
-            "The sun is behind the clouds\nthat cover the light.\nWithout change,\nyou shine on me forever.",
-            "<You shine like the stars>,\n<you light up my heart>."
+            "<Hey girl>,\nthat one moment felt like eternity.\n(The fate-like moment)\nWhen you pierced into me\nin just one moment.\n(Like lightning, in this world)",
+            "<Oh, I don’t care>, even if I have to go far,\nI’ll become the one man\nto be by your side like this.",
+            "<Time’s wasting girl>,\n<so don’t wait>, <don’t wait too long>.",
+            "<You know my name, girl>."
           ],
           "volume": 1
         },
@@ -840,9 +864,11 @@
           "title": "White Noise",
           "album": "Ex'Act",
           "lines": [
-            "You become the rain and fall down.\nCould you fall down\na little harder?\nSo my complicated feelings\nwill all be washed away.",
-            "Among all the noise in the world,\nyour small laughter,\nThat's all I need to know.",
-            "Listen carefully,\nSomewhere not far away,\n<Not far away no>.\nSomeone is standing still,\nin the same place.\nThinking only about you."
+            "You become the rain and fall down.\nCould you fall down a little harder?\nSo my complicated feelings\nwill all be washed away.",
+            "Among all the noise in the world,\nyour small laughter,\nthat's all I need to know.",
+            "Listen carefully.\nSomewhere not far away,\n<not far away no>.\nSomeone is standing still,\nin the same place.\nThinking only about you.",
+            "<Oh, I hear you>, <I feel you>.\nI can’t see you but I can hear you.\nAfter closing my eyes,\nall I have to do is find you.",
+            "In the white fog, I am the somebody lost.\n<Somebody loves you>,\nplease know this, yeah."
           ],
           "volume": 1
         },
@@ -852,8 +878,10 @@
           "album": "Don't Mess Up My Tempo",
           "lines": [
             "I realized that\nevery manmade road,\neventually comes to an end.",
-            "A place where everything splendid,\ngathered as if to tempt me.\nI only thought\nthat was the whole world.",
-            "On this road still with\na long way to go.\n<Runnin', I'm runnin'>,\n<chasing the sun>."
+            "A place where everything splendid,\ngathered as if to tempt me.\nI only thought that was the whole world.",
+            "Don’t keep track of our direction.\nThe more we wander, the thirstier we get. Past the red desert, we find an oasis.",
+            "On this road still with a long way to go.\n<Runnin', I'm runnin', chasing the sun>.",
+            "<Yeah, I'm on the road>."
           ],
           "volume": 1
         },
@@ -862,20 +890,21 @@
           "title": "Jekyll",
           "album": "Obsession",
           "lines": [
-            "Even if I block my ears,\nI can still hear\nyour endless whispers.",
-            "The other self\nthat is hidden inside me.\n<I shut you down>,\nthere is no place for you",
-            "<Got one shot>,\nSomeone define me.\n<It's do or die for me>.\n<Just one>,\nI only need myself inside of me."
+            "Even if I block my ears,\nI can still hear your endless whispers.\nYou’re making me go insane,\nfrom inside me.",
+            "The other self\nthat is hidden inside me.\n<I shut you down>,\nthere is no place for you.",
+            "<Got one shot>, someone define me.\n<It's do or die for me>.\n<Just one>,\nI only need myself inside of me."
           ],
           "volume": 1
         },
         {
           "id": 12,
           "title": "Horololo",
-          "album": "",
+          "album": "Magic - EXO-CBX",
           "lines": [
-            "Your <cool brown eyes>\nthat never met mine.\nNo matter how cool\nI try to appear, <it's not working>.",
+            "Your <cool brown eyes> that never met mine.\nNo matter how cool I try to appear,\n <it's not working>.",
             "<10 thousand times>,\nI have been thinking about you.",
-            "How can I make you\nlook back at me?\n<The beat is freaking sick boy>."
+            "A party\nyour papa and mama don’t know about.\nAnd I go <pop-pop-popping>\n<a bottle of champagne>.\n<I hear my heart bell>\n<ring-ring through the night>.\nI can’t think of anything to talk about.",
+            "How can I make you look back at me?\n<The beat is freaking sick boy>."
           ],
           "volume": 1
         },
@@ -884,23 +913,24 @@
           "title": "Smile on my face",
           "album": "Don't Mess Up My Tempo",
           "lines": [
+            "In the faint memories,\neven now those are still pretty vague,\neven your name that I kept calling isn't appearing.",
             "If you look at me\nlike nothing happened,\nthen I guess everything's fine now.",
+            "Maybe you’re a <heartbreaker>,\nI’m sure you made my heart hurt.",
             "I asked you 'Why?'\nBut you just hugged me\nwithout saying anything.\nThat was when I knew it was our end.",
-            "No one has to be hurt.\nI don't grab onto you as you go away.\nI want to send you off with a smile.\nWith a smile on my face."
+            "The traces have disappeared\nfrom my memory.\nMaybe they’ll come back to me\nBut I’ll just smile and send them back.",
+            "No one has to be hurt.\nI don't grab onto you as you go away.\nI want to send you off with a smile,\n<with a smile on my face>."
           ],
           "volume": 1
         },
         {
           "id": 14,
-          "title": "No Manners",
-          "album": "",
+          "title": "Lucky One",
+          "album": "Ex'Act",
           "lines": [
-            "The attention that the coffee cup took,\nis quiet like it's dead.\nThe more you tried to hide, it showed.\nYou told the truth unintentionally.",
-            "Throw away everything,\nso we can't even have\na single piece of hope.",
-            "No need\nfor awkward considerations,\nThe most definitive end\nwould be better.",
-            "It's easier if you think of this\nas an episode of a <drama>.",
-            "<Criminal, so cynical>\n<I'm addicted to your toxic>.",
-            "<We need to learn some manners>."
+            "You are my <lover>\namong countless people.\nA four leaf <clover> that I luckily found.",
+            "<Girl> (<Oh, girl>)\nYou’ve been secretly hiding your confession.\n<Just tell me right now>.",
+            "You and I (<Livin’ it up>),\nhere (<Just livin’ it up>),\n<keep on coming> (<oh wow wow wow>).",
+            "There is no place we can’t coexist in.\n<You are my only one>, I am your [...]."
           ],
           "volume": 1
         },
@@ -909,11 +939,13 @@
           "title": "Sign",
           "album": "Don't Mess Up My Tempo",
           "lines": [
+            "It grows faint as time passes.\nYour face when you used to love me.\nEven if you hide it, it becomes clear.",
             "The answer I'm waiting for.\nYou already know it.\nDon't even think of letting it slide.\nJust push me away instead.",
-            "Even if you act like it's not,\nI can already see through it all.\nYour lies that keep showing.\nOne by one, I see your signs.",
             "In the end you'll be trapped,\nin the secret room\nmade of all your excuses.\nYou keep getting caught\nin your own traps.",
-            "Doubts spreading in a way\nwe can't stop.\nHiding a secret, your sign.\nThe words you thoughtlessly\nsaid to me,\nI know it's all a sign.",
-            "The few slivers of hope I had\nare all broken apart.\nI threw away\nall my memories of you.\nAnd it's all a sign that this is the end."
+            "Even if you act like it's not,\nI can already see through it all.\nYour lies that keep showing.\nOne by one, I see your signs.",
+            "The few slivers of hope I had\nare all broken apart.\nI threw away all my memories of you.\nAnd it's all a sign that this is the end.",
+            "Doubts spreading in a way we can't stop.\nHiding a secret, your <sign sign sign>.\n Now stop it, don’t <lie lie lie>.\nThe words you thoughtlessly\nsaid to me, <I know> it's all a sign.",
+            "<Honestly, you da true>,\n<body talk when you move>."
           ],
           "volume": 1
         },
@@ -922,31 +954,34 @@
           "title": "El dorado",
           "album": "Exodus",
           "lines": [
-            "Toward the future\nthat no one knows of.\nThis walk will be a legend\nin the days to come.",
-            "I had the same dream again.\nI was at an endless desert.\nThere is a dazzling city.\nBut it always vanishes\nbefore I get there.",
-            "Now we're here.\nCountless times\nhave passed us by.\nI'm even more excited,\nfor the days to come.",
-            "Those who believed in me\nwere right.\nI will prove that."
+            "Those who believed in me were right.\nI will prove that.",
+            "Toward the future that no one knows of.\nThis walk will be a legend\nin the days to come.",
+            "I had the same dream again.\nI was at an endless desert.\nThere is a dazzling city.\nBut it always vanishes before I get there.",
+            "<Now we're here>.\nCountless times have passed us by.\nI'm even more excited, for the days to come.",
+            "In this dangerous journey,\nobstacles keep coming,\nbut we’ve become one\nand have overcome everything.\nThe light is getting bigger\n<No pain no gain>,\nthis is a world of mystery.",
+            "<Sail sail sail, gotta gotta go go...>"
           ],
           "volume": 1
         },
         {
           "id": 17,
-          "title": "Diamond",
-          "album": "The War",
+          "title": "Hey Mama!",
+          "album": "Hey Mama, The 1st Mini Album - EXO-CBX",
           "lines": [
-            "Measure the worth,\nIt's a clearer chance.\nHow dare you compare me?\nYou can't handle me.",
-            "the more I clash and break.\nThe clarity grows,\nI become more complete.",
-            "We shine so much\nthat we are <blinding>."
+            "I was busy all day long.\nI can’t even walk as usual,\nbut this night is too cool to go home.",
+            "<Yo>, no need to dress well.\nSo what if you came right after work?\nIt’ll take a long time if you get dolled up,\nbut you’re already pretty.",
+            "I want to see you now.\n<What you think about that>?\n<What you think about that, that>?",
+            "<Let’s make a night>, <just you and I>."
           ],
           "volume": 1
         },
         {
           "id": 18,
           "title": "Thunder",
-          "album": "",
+          "album": "Overdose",
           "lines": [
-            "You shined for a moment\nlike lightning.\nBrightening the world\nfor a moment.",
-            "You've gone too far away.\nAs time goes by,\nwe grow farther apart.\nYou're already so far away,\nprobably becoming someone's light.",
+            "You shined for a moment like lightning.\nBrightening the world for a moment.",
+            "You've gone too far away.\nAs time goes by, we grow farther apart.\nYou're already so far away,\nprobably becoming someone's light.",
             "I still believe we can go back.\nI'm counting the seconds\none by one\nand measuring our distance.",
             "Now I am finally looking for you.\n<Boom boom boom boom boom>\nI'm too late as I call out to you.\nLike thunder, I am too late."
           ],
@@ -954,31 +989,34 @@
         },
         {
           "id": 19,
-          "title": "Replay",
-          "album": "",
+          "title": "The First Snow",
+          "album": "Miracles in December",
           "lines": [
-            "My young self's heart\nfilled with sincere love.\nMaybe she's burdened\nby my young self.\nI know it by the way\nshe looks at me.",
-            "Maybe she finds\nmy good-natured self boring.\nYour gestures when you look at me\nlet me know that,\n(<and I think I'm gonna hate it, girl>)\nthe end is coming.",
-            "Noona, you're so pretty.\n(<I keep thinking 'bout you>)\nNoona, you're pretty.\n(<I keep dreaming 'bout you>)"
+            "I walked alone\non a street filled with lights,\neveryone looks happy.\nI used to think\nyou would always be there like air,\nbut I foolishly let you go, I’m so sorry.",
+            "(Such a typical story) After time passed,\nthe fact that you’re so precious\n(it always passes by)\nWhy didn’t I know back then?\nI want to tell you that it’s different now.",
+            "Is it tears or is it because of the snow?\nThat Christmas,\nI kept seeing you get farther away.\nIf only I could go back one year,\nWould we be different now?\nYeah, it’s a stupid thought,\nbut still, what if?",
+            "On this afternoon\nas the first snow is falling,\nif only I could call you, I’d be so happy.\nA year has already passed\nbut I’m still not over you.\nSo I talk to myself, “I’m lonely”.",
+            "If I met you, would tears rise up?\nThe foolish me wouldn’t be able\nto say anything.\nTell me, \"<Merry Merry Christmas>,\n hi, how have you been?\"\nWhen the snow falls would\n my bruised heart get covered whitely?"
           ],
           "volume": 1
         },
         {
           "id": 20,
           "title": "Overdose",
-          "album": "",
+          "album": "Overdose",
           "lines": [
-            "Without this feeling,\nit's like I'm dead.\nThe reason I live is\nbecause of my addiction\nto the sweetness you are.",
-            "Love is a sickness,\nan addiction, overdose.\nIt's harder to control\nas time goes by.",
+            "Without this feeling, it's like I'm dead.\nThe reason I live\nis because of my addiction\nto the sweetness you are.",
             "<Her love, her love>\nis like strong medicine to me.",
-            "<Hey doctor>!\nAm I okay like this?\nI am melting away\nin an uncontrollable attraction."
+            "<Hey doctor>!\nAm I okay like this?\nI am melting away\nin an uncontrollable attraction.",
+            "<Oh, she wants me>.\n<Oh, she’s got me>.\n<Oh, she hurts me>.",
+            "<Someone call the doctor>.\nHold me and tell me:\n Love is a sickness, an addiction, overdose.\nIt’s harder to control as time goes by."
           ],
           "volume": 1
         },
         {
           "id": 21,
           "title": "MAMA",
-          "album": "Mama",
+          "album": "MAMA",
           "lines": [
             "Why won't we look each other\nin the eye anymore?\nWhy won't we communicate?\nWhy won't we love?",
             "Why have people changed?\nHas there even been\na beautiful time before?",
@@ -990,44 +1028,47 @@
         },
         {
           "id": 22,
-          "title": "Jopping",
-          "album": "",
+          "title": "Tempo",
+          "album": "Don't Mess Up My Tempo",
           "lines": [
-            "This place is a party\nbut where are you rushing to?",
-            "<Where the competition>,\n<man, it's looking one-sided>.",
-            "<Opinionated>\n<but I'm always spitting straight facts>."
+            "This <beat> will steal her heart,\nto the rhythm <1 2 3>.\nLook around <lovely>.\nThere’s nothing separating us.\nIt’s fixed on you, this <heart beat>.",
+            "<Are you ready>?\nI'm gonna rule the city today and bring the sparks.\nYou’re already out, why are you so shy, <ma boo>? [...]\nDon’t bring anything, just hold my hand <my lady>.",
+            "<I’m doing alright, baby girl you don’t know>.",
+            "From now with me, <let’s get down>.\nEverything is perfect, I like it.\n<So don’t slow it up for me>."
           ],
           "volume": 1
         },
         {
           "id": 23,
-          "title": "Blooming day – EXO CBX",
-          "album": "",
+          "title": "Blooming day",
+          "album": "Blooming Days - The 2nd Mini Album - EXO-CBX",
           "lines": [
+            "<Hey there, don’t move.>\nI’m in the middle of placing\nyou in my eyes.\nI can tell you don’t hate it,\n<that’s the key>.",
             "Every day,\nI sprout up at the thought of you.\nSuddenly, deep inside of me,\nyou started to grow.\nYou bloom inside my heart.",
             "I'll be the start\nand end of your day,\nSo you can bloom most beautifully.\nAnswer me now...",
-            "<Can I be your boyfriend, can I>?"
+            "<So baby, can I be your boyfriend, can I>?"
           ],
           "volume": 1
         },
         {
           "id": 24,
           "title": "Love Shot",
-          "album": "Don't Mess Up My Tempo",
+          "album": "Love Shot",
           "lines": [
-            "I fill my stomach,\nstarved by too much ego.\nAn empty glass of <compassion>\nleft behind",
+            "I fill my stomach,\nstarved by <too much ego>.\nAn empty glass of <compassion>\nleft behind.",
+            "And with this one glass\nit's like I'll overflow.\nNow I fill it again, let me hear it all.",
             "It's getting twisted, <love and hate>.\nOur beautiful memories\nfading bit by bit.",
-            "And with this one glass\nit's like I'll overflow.\nNow I fill it again, let me hear it all."
+            "<People come and people go>.\nYou and I standing still in this world,\nslowly growing used to our dulled feelings."
           ],
           "volume": 1
         },
         {
           "id": 25,
           "title": "For Life",
-          "album": "",
+          "album": "For Life",
           "lines": [
             "Life is a long harmony.\nSilence has changed\nto a song called you, tonight.\nI want to listen to it forever.",
-            "I'll be the person\nyou want to lean on.\nA person that's\nlike a Christmas tree\nwith lots of presents,\nwhich I dreamt of when I was young.",
+            "I'll be the person you want to lean on.\nA person that's like a <Christmas tree>\nwith lots of presents,\nwhich I dreamt of when I was young.",
             "<Never gonna let you go>,\n<giving you my heart and soul>,\nbecause you're my everything\nin life."
           ],
           "volume": 1
@@ -1038,7 +1079,7 @@
           "album": "The War",
           "lines": [
             "The traces of your lies\npassing by like a strip of film.",
-            "What have I seen and heard till now?\nIs my body even my own?\nI can't control it.",
+            "My eyes and ears, hands and feet, <so much more>.\nWhat have I seen and heard till now?\nIs my body even my own?\nI can't control it.",
             "Looking at me like it's nothing.\n<Baby, won't you stop>?",
             "My heart is racing\nas if it'll explode.\n<I wanna know what's next>.",
             "<Up and down like a roller coaster>.\nHave I not gotten\na hold of myself yet?",
@@ -1049,9 +1090,9 @@
         {
           "id": 27,
           "title": "Sing for you",
-          "album": "",
+          "album": "Sing for you",
           "lines": [
-            "Picking up my guitar,\nthe confession I couldn't make\nI'll pretend I'm making a song,\nI'm about to sing.\nJust listen once and smile",
+            "Picking up my guitar,\nthe confession I couldn't make\nI'll pretend I'm making a song,\nI'm about to sing.\nJust listen once and smile.",
             "After today,\nI might feel awkward again,\nbut I really want to tell you today,\nso listen to me.",
             "The words I want to say,\nthe words I forgot.\nI'll confess them to you,\nit's a bit awkward, but just listen to me.",
             "<The way you cry>,\n<the way you smile>.\nI wonder how much that means to me."
@@ -1061,7 +1102,7 @@
         {
           "id": 28,
           "title": "Universe",
-          "album": "",
+          "album": "Universe - Winter Special Album",
           "lines": [
             "Memories engraved in the seasons,\nthey come and go several times.",
             "Laughter and tears, scars and healing.\nQuestions and answers,\nthey're all in you.",
@@ -1075,10 +1116,11 @@
           "title": "24/7",
           "album": "Don't Mess Up My Tempo",
           "lines": [
-            "The love movie scenes seemed so cliché,\nso why were you smiling at all of them?",
-            "Why are you fine all on your own,\nsaying you're not missing out?\nYou know everyone tells you, you're too cold.\nThinking you're too good for everyone else.",
+            "The <love movie scene> seemed so cliché,\nso why were you smiling at all of them?",
+            "\"<Bye>\", after sending you off at night.\nAs expected,\nI’m tossing and turning all night long.\nFor the first time,\nI wonder whether I’m weird.\nWhy does this feel so different to me?",
+            "Why are you fine all on your own,\nsaying you're not missing out?\nYou know everyone tells you,\nyou're too cold.\nThinking you're too good for everyone else.",
             "You're stuck in my head\nand ice is stuck in your heart.\nWhat did you think of all day long?",
-            "I can't shake off this empty feeling. [...]\nI think about it 24/7."
+            "I can't shake off this empty feeling. [...]\n<I think about it 24/7>."
           ],
           "volume": 1
         },
@@ -1091,62 +1133,6 @@
             "We walk along\nthis exciting path together.\nCovered in stars shining white.\nBefore the sleeping world\nreflected clearly in your eyes.",
             "I pass\nthrough the tunnel of time\nI spent longing for you.\nAnd was given another chance\nto return to you.\nYou're just like you are\nin my memories.",
             "This path spreading out\nwherever we reach.\nI want to walk along it with you\non this beautiful night."
-          ],
-          "volume": 1
-        }
-      ]
-    },
-    {
-      "id": "stray-kids",
-      "name": "Stray Kids",
-      "accent": "#e8455c",
-      "hidden": true,
-      "songs": [
-        {
-          "id": 1,
-          "title": "Sample Song One",
-          "album": "Sample Album",
-          "lines": [
-            "Placeholder lyric line one.",
-            "Placeholder lyric line two.",
-            "Placeholder lyric line three.",
-            "Placeholder lyric line four."
-          ],
-          "volume": 1
-        },
-        {
-          "id": 2,
-          "title": "Sample Song Two",
-          "album": "Sample Album",
-          "lines": [
-            "Placeholder lyric line one.",
-            "Placeholder lyric line two.",
-            "Placeholder lyric line three.",
-            "Placeholder lyric line four."
-          ],
-          "volume": 1
-        },
-        {
-          "id": 3,
-          "title": "Sample Song Three",
-          "album": "Sample Album",
-          "lines": [
-            "Placeholder lyric line one.",
-            "Placeholder lyric line two.",
-            "Placeholder lyric line three.",
-            "Placeholder lyric line four."
-          ],
-          "volume": 1
-        },
-        {
-          "id": 4,
-          "title": "Sample Song Four",
-          "album": "Sample Album",
-          "lines": [
-            "Placeholder lyric line one.",
-            "Placeholder lyric line two.",
-            "Placeholder lyric line three.",
-            "Placeholder lyric line four."
           ],
           "volume": 1
         }
